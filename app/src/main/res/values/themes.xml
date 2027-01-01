@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.EmeraldApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#00FFC8</item>
+        <item name="colorPrimaryVariant">#00C8A0</item>
+        <item name="colorOnPrimary">#000000</item>
+    </style>
+</resources>
